@@ -19,7 +19,7 @@ app.get("/inventory/:userid", async (req, res) => {
 
         const filtered = data.data.map(item => ({
             id: item.assetId,
-            type: item.assetType
+            type: item.assetTypeId
         }));
 
         res.json(filtered);
